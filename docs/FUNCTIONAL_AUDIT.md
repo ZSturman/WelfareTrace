@@ -33,7 +33,7 @@ Other queued work: wire saved defaults; show recoverable errors for invalid JSON
 ## Run and expected results
 
 ```sh
-cd .WelfareTrace
+cd WelfareTrace
 npm ci
 npm run dev -- --host 127.0.0.1 --port 4430 --strictPort
 npm test -- tests/storage.test.ts tests/report.test.ts tests/importers.test.ts tests/ethical-lint.test.ts tests/analytics.test.ts

@@ -11,9 +11,9 @@ Use the current plan correction and current [project next steps](WORKSPACE_RECON
 
 Latest evidence state: **executed_partial**. Documented actual web operations exist. Coverage is scoped/partial; the complete original candidate and all success/error/persistence assertions are not asserted as passed. Read the platform-specific result and remaining limits.
 
-Canonical result evidence: [result](<.WelfareTrace/docs/FUNCTIONAL_AUDIT.md>)
+Canonical result evidence: [result](<docs/FUNCTIONAL_AUDIT.md>)
 
-Dated startup evidence: [Screenshot](<.WelfareTrace/docs/evidence/workspace-audit-2026-10-10/AppLaunchAudit/2026-10-05/screenshots/325775a0a646.jpg>), [Log](<.WelfareTrace/docs/evidence/workspace-audit-2026-10-10/AppLaunchAudit/2026-10-05/325775a0a646/server.log>)
+Dated startup evidence: [Screenshot](<docs/evidence/workspace-audit-2026-10-10/AppLaunchAudit/2026-10-05/screenshots/325775a0a646.jpg>), [Log](<docs/evidence/workspace-audit-2026-10-10/AppLaunchAudit/2026-10-05/325775a0a646/server.log>)
 
 Missing historical startup references: None.
 
