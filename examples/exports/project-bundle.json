@@ -1,0 +1,502 @@
+{
+  "schema_version": "1.0",
+  "project": {
+    "project_id": "demo_project",
+    "name": "WelfareTrace Demo",
+    "description": "Synthetic two-animal demo session with an intentional low-confidence span and an intentional missing-data gap.",
+    "default_ethogram_id": "welfaretrace-default-1.0",
+    "observer_name": "Demo Reviewer",
+    "created_at": "2026-05-19T15:46:22.817Z",
+    "updated_at": "2026-05-19T15:46:22.817Z"
+  },
+  "sessions": [
+    {
+      "session_id": "demo_session_001",
+      "project_id": "demo_project",
+      "name": "Demo session — two animals, 3 minutes",
+      "source_filename": "demo_clip_pose.csv",
+      "source_format": "welfaretrace-csv",
+      "source_sha256": "6ace955c45943d91616bfdf9d2f31db729668c4b32169f07d3e9c2210c1fad20",
+      "video_filename": "demo_clip.mp4",
+      "fps": 30,
+      "total_frames": 5400,
+      "duration_seconds": 180,
+      "ethogram_id": "welfaretrace-default-1.0",
+      "notes": "Bundled synthetic data — intentionally contains a low-confidence tracking span and a missing-data gap so reviewers can see how WelfareTrace surfaces uncertainty.",
+      "imported_at": "2026-05-19T15:46:22.817Z"
+    }
+  ],
+  "animals": [
+    {
+      "animal_id": "animal_alpha",
+      "session_id": "demo_session_001",
+      "display_name": "ALPHA",
+      "bodyparts": [
+        "nose",
+        "spine",
+        "tail_base"
+      ],
+      "frame_count": 5400
+    },
+    {
+      "animal_id": "animal_beta",
+      "session_id": "demo_session_001",
+      "display_name": "BETA",
+      "bodyparts": [
+        "nose",
+        "spine",
+        "tail_base"
+      ],
+      "frame_count": 5400
+    }
+  ],
+  "ethograms": [
+    {
+      "ethogram_id": "welfaretrace-default-1.0",
+      "name": "WelfareTrace Default (welfare-oriented)",
+      "description": "A conservative starting ethogram for welfare review. Adapt for species, context, and study question.",
+      "version": "1.0.0",
+      "created_at": "2026-05-19T15:46:22.867Z",
+      "updated_at": "2026-05-19T15:46:22.867Z",
+      "entries": [
+        {
+          "label": "pacing",
+          "definition": "Repetitive locomotion along a fixed, narrow path with no apparent functional goal.",
+          "inclusion_criteria": "At least three repetitions of the same path within a short interval, no environmental change between repetitions.",
+          "exclusion_criteria": "Exploratory locomotion in response to a new stimulus; locomotion toward food, water, or a conspecific.",
+          "welfare_relevance": "Often associated with restricted environments or chronic stress, but interpretation is highly species- and context-dependent.",
+          "caution": "Pacing is not a diagnosis. Requires confirmation by a domain expert and contextual information about the enclosure and animal history.",
+          "category": "expert-review-needed",
+          "species_context": "",
+          "color": "#f25f5c"
+        },
+        {
+          "label": "freezing",
+          "definition": "Sudden cessation of voluntary movement while remaining upright and alert.",
+          "inclusion_criteria": "No locomotion or limb movement for ≥1 second; head and trunk still.",
+          "exclusion_criteria": "Resting postures; grooming pauses; sleep.",
+          "welfare_relevance": "May indicate acute fear or startle.",
+          "caution": "Freezing also occurs during normal attention and predator vigilance. Context is required for interpretation.",
+          "category": "welfare-relevant",
+          "species_context": "",
+          "color": "#f5a524"
+        },
+        {
+          "label": "limping",
+          "definition": "Asymmetric gait with reduced weight-bearing on one or more limbs.",
+          "inclusion_criteria": "Visible gait asymmetry across ≥3 consecutive strides.",
+          "exclusion_criteria": "Single mis-step; gait change on uneven substrate.",
+          "welfare_relevance": "Possible musculoskeletal injury, foot lesion, or neurological issue.",
+          "caution": "Veterinary examination is required to determine cause. Pose data alone cannot establish injury.",
+          "category": "expert-review-needed",
+          "species_context": "",
+          "color": "#f25f5c"
+        },
+        {
+          "label": "grooming",
+          "definition": "Self-directed cleaning behavior involving licking, scratching, or wiping.",
+          "inclusion_criteria": "Repetitive contact between the body and mouth, paws, or substrate.",
+          "exclusion_criteria": "Brief incidental contact; allogrooming (directed at another animal).",
+          "welfare_relevance": "Normal in moderation. Excessive or self-injurious grooming may be welfare-relevant.",
+          "caution": "Distinguishing normal from excessive grooming requires baseline observation.",
+          "category": "observation-only",
+          "species_context": "",
+          "color": "#5ec88c"
+        },
+        {
+          "label": "feeding",
+          "definition": "Ingestion of food items.",
+          "inclusion_criteria": "Direct contact between mouth and food source with apparent ingestion.",
+          "exclusion_criteria": "Investigating food without ingestion; food hoarding without ingestion.",
+          "welfare_relevance": "Absence over expected intervals may be welfare-relevant.",
+          "caution": "",
+          "category": "observation-only",
+          "species_context": "",
+          "color": "#5ec88c"
+        },
+        {
+          "label": "drinking",
+          "definition": "Ingestion of water or other fluid.",
+          "inclusion_criteria": "Contact between mouth and water source consistent with lapping or sipping.",
+          "exclusion_criteria": "Investigating water without ingestion.",
+          "welfare_relevance": "Absence over expected intervals may be welfare-relevant.",
+          "caution": "",
+          "category": "observation-only",
+          "species_context": "",
+          "color": "#7aa2ff"
+        },
+        {
+          "label": "huddling",
+          "definition": "Close physical contact with one or more conspecifics with reduced movement.",
+          "inclusion_criteria": "Body-to-body contact maintained for ≥3 seconds.",
+          "exclusion_criteria": "Brief passing contact; aggressive contact.",
+          "welfare_relevance": "Often a normal social/thermoregulatory behavior; deviation from baseline may be informative.",
+          "caution": "",
+          "category": "observation-only",
+          "species_context": "",
+          "color": "#7aa2ff"
+        },
+        {
+          "label": "play",
+          "definition": "Spontaneous, non-functional movement or social interaction with relaxed posture.",
+          "inclusion_criteria": "Bouncy or exaggerated movement; repeated approach-retreat with a conspecific; relaxed face/body cues.",
+          "exclusion_criteria": "Aggression; stereotypy; locomotion toward food or shelter.",
+          "welfare_relevance": "Presence often associated with positive welfare states.",
+          "caution": "Play–aggression distinction is species-specific and can be subtle.",
+          "category": "welfare-relevant",
+          "species_context": "",
+          "color": "#5ec88c"
+        },
+        {
+          "label": "restlessness",
+          "definition": "Frequent posture changes or short bouts of locomotion without sustained activity.",
+          "inclusion_criteria": "≥3 posture changes within 30 seconds without a clear external trigger.",
+          "exclusion_criteria": "Response to a disturbance; transition between defined behaviors.",
+          "welfare_relevance": "May indicate discomfort, agitation, or disturbed rest.",
+          "caution": "Highly context-dependent. Not interpretable from pose alone.",
+          "category": "welfare-relevant",
+          "species_context": "",
+          "color": "#f5a524"
+        },
+        {
+          "label": "isolation",
+          "definition": "Sustained spatial separation from conspecifics in a group setting.",
+          "inclusion_criteria": "Distance from nearest conspecific exceeds baseline for ≥30 seconds.",
+          "exclusion_criteria": "Brief separations; solitary species in normal context.",
+          "welfare_relevance": "May indicate illness, social conflict, or other welfare-relevant change.",
+          "caution": "Requires knowledge of normal social structure and enclosure layout.",
+          "category": "welfare-relevant",
+          "species_context": "",
+          "color": "#f5a524"
+        },
+        {
+          "label": "aggression",
+          "definition": "Forceful contact or threat directed at a conspecific.",
+          "inclusion_criteria": "Lunging, biting, pinning, or sustained threat posture directed at another animal.",
+          "exclusion_criteria": "Play-fighting with relaxed cues; defensive responses to handling.",
+          "welfare_relevance": "Welfare-relevant for both initiator and recipient.",
+          "caution": "Aggression vs play vs ritualised contact varies by species and group structure.",
+          "category": "expert-review-needed",
+          "species_context": "",
+          "color": "#f25f5c"
+        },
+        {
+          "label": "stereotypy",
+          "definition": "Repetitive, invariant behavior with no apparent function (other than pacing, which is annotated separately).",
+          "inclusion_criteria": "≥3 identical repetitions of a non-functional motor pattern.",
+          "exclusion_criteria": "Pacing (use the pacing label); repetitive normal behavior (e.g. chewing food).",
+          "welfare_relevance": "A recognised welfare indicator in many species.",
+          "caution": "Interpretation requires species-specific knowledge and ruling out medical and environmental causes.",
+          "category": "expert-review-needed",
+          "species_context": "",
+          "color": "#f25f5c"
+        },
+        {
+          "label": "resting",
+          "definition": "Sustained low-activity posture, including lying and sitting.",
+          "inclusion_criteria": "Recumbent or settled posture for ≥10 seconds with minimal limb movement.",
+          "exclusion_criteria": "Freezing; brief pauses between activities.",
+          "welfare_relevance": "Normal in moderation; deviation from baseline may be informative.",
+          "caution": "",
+          "category": "observation-only",
+          "species_context": "",
+          "color": "#7aa2ff"
+        },
+        {
+          "label": "unknown",
+          "definition": "Behavior is observed but cannot be confidently labelled.",
+          "inclusion_criteria": "Use when uncertain. Add notes describing what is observed.",
+          "exclusion_criteria": "",
+          "welfare_relevance": "",
+          "caution": "Prefer \"unknown\" over a guessed label. Unknown segments preserve reviewer uncertainty.",
+          "category": "observation-only",
+          "species_context": "",
+          "color": "#9aa3c7"
+        }
+      ]
+    }
+  ],
+  "annotations": [
+    {
+      "annotation_id": "46b7762e-e369-4e30-85bf-89766c1c303c",
+      "session_id": "demo_session_001",
+      "animal_id": "animal_alpha",
+      "behavior_label": "resting",
+      "start_frame": 60,
+      "end_frame": 540,
+      "start_time_seconds": 2,
+      "end_time_seconds": 18,
+      "observer": "Demo Reviewer",
+      "observer_confidence": 0.9,
+      "notes": "Lying near enclosure wall.",
+      "created_at": "2026-05-19T15:46:22.816Z",
+      "updated_at": "2026-05-19T15:46:22.816Z",
+      "source": "demo"
+    },
+    {
+      "annotation_id": "65946a81-e567-4ec3-a7d8-bd4613260d5f",
+      "session_id": "demo_session_001",
+      "animal_id": "animal_alpha",
+      "behavior_label": "grooming",
+      "start_frame": 660,
+      "end_frame": 1050,
+      "start_time_seconds": 22,
+      "end_time_seconds": 35,
+      "observer": "Demo Reviewer",
+      "observer_confidence": 0.85,
+      "notes": "Self-grooming flanks.",
+      "created_at": "2026-05-19T15:46:22.816Z",
+      "updated_at": "2026-05-19T15:46:22.816Z",
+      "source": "demo"
+    },
+    {
+      "annotation_id": "f5ee9082-3dee-44c3-93c5-1caadf115e52",
+      "session_id": "demo_session_001",
+      "animal_id": "animal_alpha",
+      "behavior_label": "feeding",
+      "start_frame": 1140,
+      "end_frame": 1560,
+      "start_time_seconds": 38,
+      "end_time_seconds": 52,
+      "observer": "Demo Reviewer",
+      "observer_confidence": 0.95,
+      "notes": "Bowl A.",
+      "created_at": "2026-05-19T15:46:22.816Z",
+      "updated_at": "2026-05-19T15:46:22.816Z",
+      "source": "demo"
+    },
+    {
+      "annotation_id": "165f1900-cd7d-41b9-a6d1-7f2a07bf589a",
+      "session_id": "demo_session_001",
+      "animal_id": "animal_beta",
+      "behavior_label": "play",
+      "start_frame": 360,
+      "end_frame": 840,
+      "start_time_seconds": 12,
+      "end_time_seconds": 28,
+      "observer": "Demo Reviewer",
+      "observer_confidence": 0.7,
+      "notes": "Bouncy approach to alpha.",
+      "created_at": "2026-05-19T15:46:22.816Z",
+      "updated_at": "2026-05-19T15:46:22.816Z",
+      "source": "demo"
+    },
+    {
+      "annotation_id": "77135c58-0294-4b8c-ade4-298942beb7cf",
+      "session_id": "demo_session_001",
+      "animal_id": "animal_beta",
+      "behavior_label": "huddling",
+      "start_frame": 1200,
+      "end_frame": 1740,
+      "start_time_seconds": 40,
+      "end_time_seconds": 58,
+      "observer": "Demo Reviewer",
+      "observer_confidence": 0.8,
+      "notes": "Contact with alpha.",
+      "created_at": "2026-05-19T15:46:22.816Z",
+      "updated_at": "2026-05-19T15:46:22.816Z",
+      "source": "demo"
+    },
+    {
+      "annotation_id": "8dd359b9-8c7f-4348-a725-49629dabdc53",
+      "session_id": "demo_session_001",
+      "animal_id": "animal_alpha",
+      "behavior_label": "pacing",
+      "start_frame": 2400,
+      "end_frame": 3300,
+      "start_time_seconds": 80,
+      "end_time_seconds": 110,
+      "observer": "Demo Reviewer",
+      "observer_confidence": 0.55,
+      "notes": "Possible welfare-relevant observation; requires human interpretation. Path repeats along wall.",
+      "created_at": "2026-05-19T15:46:22.816Z",
+      "updated_at": "2026-05-19T15:46:22.816Z",
+      "source": "demo"
+    },
+    {
+      "annotation_id": "e349e83b-b8da-4c17-81e8-a1c51f01004c",
+      "session_id": "demo_session_001",
+      "animal_id": "animal_beta",
+      "behavior_label": "restlessness",
+      "start_frame": 2640,
+      "end_frame": 3000,
+      "start_time_seconds": 88,
+      "end_time_seconds": 100,
+      "observer": "Demo Reviewer",
+      "observer_confidence": 0.6,
+      "notes": "Frequent posture changes.",
+      "created_at": "2026-05-19T15:46:22.816Z",
+      "updated_at": "2026-05-19T15:46:22.816Z",
+      "source": "demo"
+    },
+    {
+      "annotation_id": "acb35b73-da64-4778-b266-a697335e6b1a",
+      "session_id": "demo_session_001",
+      "animal_id": "animal_alpha",
+      "behavior_label": "drinking",
+      "start_frame": 3960,
+      "end_frame": 4200,
+      "start_time_seconds": 132,
+      "end_time_seconds": 140,
+      "observer": "Demo Reviewer",
+      "observer_confidence": 0.9,
+      "notes": "Bottle B.",
+      "created_at": "2026-05-19T15:46:22.816Z",
+      "updated_at": "2026-05-19T15:46:22.816Z",
+      "source": "demo"
+    },
+    {
+      "annotation_id": "a7e6e0ae-be1a-40f8-8149-7d4ebc6e1edd",
+      "session_id": "demo_session_001",
+      "animal_id": "animal_beta",
+      "behavior_label": "resting",
+      "start_frame": 3900,
+      "end_frame": 4800,
+      "start_time_seconds": 130,
+      "end_time_seconds": 160,
+      "observer": "Demo Reviewer",
+      "observer_confidence": 0.85,
+      "notes": "",
+      "created_at": "2026-05-19T15:46:22.816Z",
+      "updated_at": "2026-05-19T15:46:22.816Z",
+      "source": "demo"
+    },
+    {
+      "annotation_id": "61cdcf28-cca0-4ece-8cf8-00ce345d0d53",
+      "session_id": "demo_session_001",
+      "animal_id": "animal_alpha",
+      "behavior_label": "unknown",
+      "start_frame": 4350,
+      "end_frame": 4560,
+      "start_time_seconds": 145,
+      "end_time_seconds": 152,
+      "observer": "Demo Reviewer",
+      "observer_confidence": 0.4,
+      "notes": "Occluded by enrichment object.",
+      "created_at": "2026-05-19T15:46:22.816Z",
+      "updated_at": "2026-05-19T15:46:22.816Z",
+      "source": "demo"
+    },
+    {
+      "annotation_id": "da28b0c8-2cf6-449c-b488-9e78f615fd5d",
+      "session_id": "demo_session_001",
+      "animal_id": "animal_beta",
+      "behavior_label": "grooming",
+      "start_frame": 4860,
+      "end_frame": 5220,
+      "start_time_seconds": 162,
+      "end_time_seconds": 174,
+      "observer": "Demo Reviewer",
+      "observer_confidence": 0.85,
+      "notes": "",
+      "created_at": "2026-05-19T15:46:22.816Z",
+      "updated_at": "2026-05-19T15:46:22.816Z",
+      "source": "demo"
+    },
+    {
+      "annotation_id": "93a7a61a-9f5e-4051-a514-9e21a1b81070",
+      "session_id": "demo_session_001",
+      "animal_id": "animal_alpha",
+      "behavior_label": "isolation",
+      "start_frame": 4740,
+      "end_frame": 5340,
+      "start_time_seconds": 158,
+      "end_time_seconds": 178,
+      "observer": "Demo Reviewer",
+      "observer_confidence": 0.6,
+      "notes": "Distance from beta exceeds baseline; expert review needed.",
+      "created_at": "2026-05-19T15:46:22.816Z",
+      "updated_at": "2026-05-19T15:46:22.816Z",
+      "source": "demo"
+    }
+  ],
+  "warnings": [
+    {
+      "warning_id": "32d4c08c-6665-478f-850b-505988a1a574",
+      "created_at": "2026-05-19T15:46:22.847Z",
+      "details": {},
+      "session_id": "demo_session_001",
+      "code": "parser_best_effort",
+      "severity": "info",
+      "message": "Synthetic demo data — for demonstration only. Not a real animal observation."
+    },
+    {
+      "warning_id": "763ec518-a992-4b57-9555-1f1eda02f903",
+      "created_at": "2026-05-19T15:46:22.851Z",
+      "details": {
+        "mean_confidence": 0.3489327420546935,
+        "start_time_seconds": 60,
+        "end_time_seconds": 75.0333
+      },
+      "session_id": "demo_session_001",
+      "code": "low_confidence_span",
+      "severity": "warn",
+      "message": "Low-confidence pose for animal \"animal_alpha\" frames 1800–2250 (mean 0.35 < 0.60)",
+      "animal_id": "animal_alpha",
+      "start_frame": 1800,
+      "end_frame": 2250
+    },
+    {
+      "warning_id": "ce2c06f2-176c-46b7-8098-ffac8e8d77f4",
+      "created_at": "2026-05-19T15:46:22.852Z",
+      "details": {
+        "mean_confidence": 0.35268366592756833,
+        "start_time_seconds": 60,
+        "end_time_seconds": 75.0333
+      },
+      "session_id": "demo_session_001",
+      "code": "low_confidence_span",
+      "severity": "warn",
+      "message": "Low-confidence pose for animal \"animal_beta\" frames 1800–2250 (mean 0.35 < 0.60)",
+      "animal_id": "animal_beta",
+      "start_frame": 1800,
+      "end_frame": 2250
+    },
+    {
+      "warning_id": "af6c59c1-71a1-4129-9999-9a7091251f51",
+      "created_at": "2026-05-19T15:46:22.866Z",
+      "details": {
+        "bodypart": "nose",
+        "gap_frames": 152
+      },
+      "session_id": "demo_session_001",
+      "code": "coordinate_gap",
+      "severity": "info",
+      "message": "Coordinate gap of 152 frames for animal \"animal_beta\" bodypart \"nose\" (frames 3599→3751)",
+      "animal_id": "animal_beta",
+      "start_frame": 3599,
+      "end_frame": 3751
+    },
+    {
+      "warning_id": "538bbd7c-08ea-4114-8357-f172514864cd",
+      "created_at": "2026-05-19T15:46:22.867Z",
+      "details": {
+        "bodypart": "spine",
+        "gap_frames": 152
+      },
+      "session_id": "demo_session_001",
+      "code": "coordinate_gap",
+      "severity": "info",
+      "message": "Coordinate gap of 152 frames for animal \"animal_beta\" bodypart \"spine\" (frames 3599→3751)",
+      "animal_id": "animal_beta",
+      "start_frame": 3599,
+      "end_frame": 3751
+    },
+    {
+      "warning_id": "7e3375dc-2b01-4e87-8490-772954aca427",
+      "created_at": "2026-05-19T15:46:22.867Z",
+      "details": {
+        "bodypart": "tail_base",
+        "gap_frames": 152
+      },
+      "session_id": "demo_session_001",
+      "code": "coordinate_gap",
+      "severity": "info",
+      "message": "Coordinate gap of 152 frames for animal \"animal_beta\" bodypart \"tail_base\" (frames 3599→3751)",
+      "animal_id": "animal_beta",
+      "start_frame": 3599,
+      "end_frame": 3751
+    }
+  ],
+  "pose_rows": []
+}

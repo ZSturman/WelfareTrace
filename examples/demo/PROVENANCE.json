@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-05-19T16:17:58.005Z",
+  "generator": "scripts/fetch-real-data.ts",
+  "sources": [
+    {
+      "id": "dlc_openfield",
+      "url": "https://raw.githubusercontent.com/DeepLabCut/DeepLabCut/main/examples/openfield-Pranav-2018-10-30/labeled-data/m4s1/CollectedData_Pranav.csv",
+      "sha256": "4772b40c61d368ac29f283483719e4ea3be5d38a52dabcc414aae0c8699fd9c7",
+      "license": "Apache-2.0",
+      "citation": "Mathis A, Mamidanna P, Cury KM, Abe T, Murthy VN, Mathis MW, Bethge M (2018). DeepLabCut: markerless pose estimation of user-defined body parts with deep learning. Nature Neuroscience 21, 1281–1289.",
+      "derived_files": [
+        "dlc_openfield_pose.csv"
+      ],
+      "notes": "Pose-only demo. 464 pose rows derived from 116 ground-truth human-labelled frames; confidence is set to 1.0 because the upstream CSV records ground-truth coordinates rather than model predictions."
+    },
+    {
+      "id": "calms21_task1",
+      "url": "https://data.caltech.edu/records/s0vdx-0k302/files/task1_classic_classification.zip?download=1",
+      "sha256": "f1cd2f46771cc3834020d187604da53e5ff330121f5a816146f14192fb0bf427",
+      "license": "CC-BY-4.0",
+      "citation": "Sun JJ, Karigo T, Chakraborty D, Mohanty SP, Wild B, Sun Q, Chen C, Anderson DJ, Perona P, Yue Y, Kennedy A (2021). The Multi-Agent Behavior Dataset: Mouse Dyadic Social Interactions. arXiv:2104.02710. CaltechDATA. https://doi.org/10.22002/D1.1991",
+      "derived_files": [
+        "calms21_pose.csv",
+        "calms21_annotations.csv"
+      ],
+      "notes": "12600 pose rows and 6 run-length-encoded behavior spans extracted from the first 30 s of sequence \"task1/test/mouse071_task1_annotator1\" (annotator-id_0). Labels are mapped: 0→attack, 1→investigation, 2→mount, 3→other. Confidence is set to 1.0 because CalMS21 distributes tracked-pose ground truth without per-frame uncertainty."
+    }
+  ]
+}

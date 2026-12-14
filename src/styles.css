@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer components {
+  .panel {
+    @apply rounded-lg border border-white/5 bg-bg-panel shadow-sm;
+  }
+  .panel-pad {
+    @apply panel p-4;
+  }
+  .btn {
+    @apply inline-flex items-center gap-1.5 rounded-md px-3 py-1.5 text-sm font-medium transition
+           focus:outline-none focus-visible:ring-2 focus-visible:ring-accent;
+  }
+  .btn-primary {
+    @apply btn bg-accent text-bg hover:bg-accent/90 disabled:opacity-50;
+  }
+  .btn-ghost {
+    @apply btn bg-white/5 text-ink hover:bg-white/10;
+  }
+  .btn-danger {
+    @apply btn bg-accent-danger/80 text-white hover:bg-accent-danger;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs;
+  }
+  .pill-ok {
+    @apply chip bg-accent-ok/20 text-accent-ok;
+  }
+  .pill-warn {
+    @apply chip bg-accent-warn/20 text-accent-warn;
+  }
+  .pill-danger {
+    @apply chip bg-accent-danger/20 text-accent-danger;
+  }
+  .pill-info {
+    @apply chip bg-accent/20 text-accent;
+  }
+  .input {
+    @apply w-full rounded-md border border-white/10 bg-bg-soft px-2.5 py-1.5 text-sm text-ink
+           placeholder:text-ink-muted focus:border-accent focus:outline-none focus:ring-1 focus:ring-accent;
+  }
+  .label-xs {
+    @apply text-[10px] uppercase tracking-wider text-ink-muted;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.16);
+}

@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: >
+  If you use WelfareTrace in research that contributes to a publication,
+  please cite both this software and the upstream pose-estimation tool
+  you used (e.g. SLEAP, DeepLabCut).
+title: "WelfareTrace: a local-first behavior review workbench for animal pose data"
+type: software
+authors:
+  - family-names: "WelfareTrace contributors"
+    given-names: ""
+repository-code: "https://github.com/ZSturman/WelfareTrace"
+license: MIT
+version: "0.2.0"
+date-released: "2026-05-19"
+keywords:
+  - animal behavior
+  - ethology
+  - pose estimation
+  - welfare
+  - reproducibility
+  - open source
+references:
+  - type: article
+    authors:
+      - family-names: Pereira
+        given-names: T.D.
+    title: "SLEAP: A deep learning system for multi-animal pose tracking"
+    journal: "Nature Methods"
+    year: 2022
+  - type: article
+    authors:
+      - family-names: Mathis
+        given-names: A.
+    title: "DeepLabCut: markerless pose estimation of user-defined body parts with deep learning"
+    journal: "Nature Neuroscience"
+    year: 2018

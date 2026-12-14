@@ -1,0 +1,13 @@
+annotation_id,session_id,animal_id,behavior_label,start_frame,end_frame,start_time_seconds,end_time_seconds,observer,observer_confidence,notes,created_at,updated_at,source
+9cb7c102-14e3-40f9-bce7-c122c9612292,demo_session_001,animal_alpha,resting,60,540,2,18,Demo Reviewer,0.9,"Lying near enclosure wall.",2026-05-19T15:45:15.323Z,2026-05-19T15:45:15.323Z,demo
+68def6b6-6f46-412a-aef4-9801058b0c4e,demo_session_001,animal_alpha,grooming,660,1050,22,35,Demo Reviewer,0.85,"Self-grooming flanks.",2026-05-19T15:45:15.323Z,2026-05-19T15:45:15.323Z,demo
+1a1427e2-5831-4f4b-8d63-fc249af20bd2,demo_session_001,animal_alpha,feeding,1140,1560,38,52,Demo Reviewer,0.95,"Bowl A.",2026-05-19T15:45:15.323Z,2026-05-19T15:45:15.323Z,demo
+de2f7fe9-e348-4247-b524-23ade5f0b376,demo_session_001,animal_beta,play,360,840,12,28,Demo Reviewer,0.7,"Bouncy approach to alpha.",2026-05-19T15:45:15.323Z,2026-05-19T15:45:15.323Z,demo
+ec2bae72-c574-4d8a-a3a3-98bbe28d6b34,demo_session_001,animal_beta,huddling,1200,1740,40,58,Demo Reviewer,0.8,"Contact with alpha.",2026-05-19T15:45:15.323Z,2026-05-19T15:45:15.323Z,demo
+b29eafd2-6e5e-4d79-87b5-f8a0a1e9e3b2,demo_session_001,animal_alpha,pacing,2400,3300,80,110,Demo Reviewer,0.55,"Possible welfare-relevant observation; requires human interpretation. Path repeats along wall.",2026-05-19T15:45:15.323Z,2026-05-19T15:45:15.323Z,demo
+91a127ef-49f6-4820-b1fa-f5356c63d5e8,demo_session_001,animal_beta,restlessness,2640,3000,88,100,Demo Reviewer,0.6,"Frequent posture changes.",2026-05-19T15:45:15.323Z,2026-05-19T15:45:15.323Z,demo
+bd4e0d0c-1f62-4fd4-ae43-e1e6f1b0a514,demo_session_001,animal_alpha,drinking,3960,4200,132,140,Demo Reviewer,0.9,"Bottle B.",2026-05-19T15:45:15.323Z,2026-05-19T15:45:15.323Z,demo
+6f5111a2-c671-44fb-9270-bee9ab556254,demo_session_001,animal_beta,resting,3900,4800,130,160,Demo Reviewer,0.85,"",2026-05-19T15:45:15.323Z,2026-05-19T15:45:15.323Z,demo
+8b9cad48-2e64-415c-909e-8dcedbfbfb8d,demo_session_001,animal_alpha,unknown,4350,4560,145,152,Demo Reviewer,0.4,"Occluded by enrichment object.",2026-05-19T15:45:15.323Z,2026-05-19T15:45:15.323Z,demo
+22c0e36a-1ddb-4284-9be0-3ab041291f35,demo_session_001,animal_beta,grooming,4860,5220,162,174,Demo Reviewer,0.85,"",2026-05-19T15:45:15.323Z,2026-05-19T15:45:15.323Z,demo
+fb5b0956-7eea-4c5e-8118-249091a7f112,demo_session_001,animal_alpha,isolation,4740,5340,158,178,Demo Reviewer,0.6,"Distance from beta exceeds baseline; expert review needed.",2026-05-19T15:45:15.323Z,2026-05-19T15:45:15.323Z,demo

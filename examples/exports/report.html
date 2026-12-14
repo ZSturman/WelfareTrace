@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>WelfareTrace Demo — Demo session — two animals, 3 minutes — Welfare evidence report</title>
+<style>
+  :root { color-scheme: light; }
+  body { font: 14px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+         max-width: 920px; margin: 2rem auto; padding: 0 1.25rem; color: #1a1d2b; }
+  h1, h2, h3 { color: #0b1020; }
+  h1 { border-bottom: 2px solid #d7ddee; padding-bottom: 0.4rem; }
+  h2 { border-bottom: 1px solid #e3e7f3; padding-bottom: 0.2rem; margin-top: 2rem; }
+  code, pre { font-family: "JetBrains Mono", ui-monospace, monospace; }
+  pre { background: #f3f5fb; padding: 0.75rem; border-radius: 6px; overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; margin: 0.75rem 0 1.5rem; }
+  th, td { border: 1px solid #d7ddee; padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
+  th { background: #eef1f9; }
+  blockquote { color: #6b7396; border-left: 3px solid #c8d0e6; margin: 0; padding: 0.2rem 0.9rem; }
+  @media print {
+    body { margin: 0; max-width: none; }
+    h2 { page-break-after: avoid; }
+    table, tr, td, th { page-break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<h1>Welfare evidence report</h1>
+<blockquote>
+<p>WelfareTrace Behavior Review Workbench v0.1.0 · schema 1.0
+Generated 2026-05-19T15:46:22.878Z</p>
+</blockquote>
+<h2>Project</h2>
+<ul>
+<li><strong>Project:</strong> WelfareTrace Demo</li>
+<li><strong>Description:</strong> Synthetic two-animal demo session with an intentional low-confidence span and an intentional missing-data gap.</li>
+<li><strong>Observer of record:</strong> Demo Reviewer</li>
+</ul>
+<h2>Session</h2>
+<ul>
+<li><strong>Session:</strong> Demo session — two animals, 3 minutes</li>
+<li><strong>Source file:</strong> demo_clip_pose.csv</li>
+<li><strong>Source format:</strong> <code>welfaretrace-csv</code></li>
+<li><strong>Source SHA-256:</strong> <code>6ace955c45943d91616bfdf9d2f31db729668c4b32169f07d3e9c2210c1fad20</code></li>
+<li><strong>Video filename:</strong> demo_clip.mp4</li>
+<li><strong>FPS:</strong> 30</li>
+<li><strong>Total frames:</strong> 5400</li>
+<li><strong>Duration:</strong> 3m 0.0s</li>
+<li><strong>Imported at:</strong> 2026-05-19T15:46:22.817Z</li>
+</ul>
+<h2>Ethogram</h2>
+<ul>
+<li><strong>Name:</strong> WelfareTrace Default (welfare-oriented) (v1.0.0)</li>
+<li><strong>Ethogram ID:</strong> <code>welfaretrace-default-1.0</code></li>
+<li><strong>Labels:</strong> pacing, freezing, limping, grooming, feeding, drinking, huddling, play, restlessness, isolation, aggression, stereotypy, resting, unknown</li>
+</ul>
+<p>Definitions, inclusion/exclusion criteria, welfare relevance, and caution
+notes are stored with the ethogram. Annotations below should be read in
+conjunction with those definitions.</p>
+<h2>Annotation summary — by behavior</h2>
+<table>
+<thead>
+<tr>
+<th>Behavior</th>
+<th>Count</th>
+<th>Total duration</th>
+<th>Mean observer confidence</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>resting</td>
+<td>2</td>
+<td>46.00s</td>
+<td>0.88</td>
+</tr>
+<tr>
+<td>pacing</td>
+<td>1</td>
+<td>30.00s</td>
+<td>0.55</td>
+</tr>
+<tr>
+<td>grooming</td>
+<td>2</td>
+<td>25.00s</td>
+<td>0.85</td>
+</tr>
+<tr>
+<td>isolation</td>
+<td>1</td>
+<td>20.00s</td>
+<td>0.60</td>
+</tr>
+<tr>
+<td>huddling</td>
+<td>1</td>
+<td>18.00s</td>
+<td>0.80</td>
+</tr>
+<tr>
+<td>play</td>
+<td>1</td>
+<td>16.00s</td>
+<td>0.70</td>
+</tr>
+<tr>
+<td>feeding</td>
+<td>1</td>
+<td>14.00s</td>
+<td>0.95</td>
+</tr>
+<tr>
+<td>restlessness</td>
+<td>1</td>
+<td>12.00s</td>
+<td>0.60</td>
+</tr>
+<tr>
+<td>drinking</td>
+<td>1</td>
+<td>8.00s</td>
+<td>0.90</td>
+</tr>
+<tr>
+<td>unknown</td>
+<td>1</td>
+<td>7.00s</td>
+<td>0.40</td>
+</tr>
+</tbody></table>
+<h2>Annotation summary — by animal</h2>
+<table>
+<thead>
+<tr>
+<th>Animal</th>
+<th>Annotations</th>
+<th>Total duration</th>
+<th>Observed labels</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>animal_alpha</td>
+<td>7</td>
+<td>1m 48.0s</td>
+<td>resting, grooming, feeding, pacing, drinking, unknown, isolation</td>
+</tr>
+<tr>
+<td>animal_beta</td>
+<td>5</td>
+<td>1m 28.0s</td>
+<td>play, huddling, restlessness, resting, grooming</td>
+</tr>
+</tbody></table>
+<h2>Annotations (full table)</h2>
+<table>
+<thead>
+<tr>
+<th>Animal</th>
+<th>Behavior</th>
+<th>Start (s)</th>
+<th>End (s)</th>
+<th>Frames</th>
+<th>Observer</th>
+<th>Conf.</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>animal_alpha</td>
+<td>resting</td>
+<td>2.00</td>
+<td>18.00</td>
+<td>60–540</td>
+<td>Demo Reviewer</td>
+<td>0.90</td>
+<td>Lying near enclosure wall.</td>
+</tr>
+<tr>
+<td>animal_alpha</td>
+<td>grooming</td>
+<td>22.00</td>
+<td>35.00</td>
+<td>660–1050</td>
+<td>Demo Reviewer</td>
+<td>0.85</td>
+<td>Self-grooming flanks.</td>
+</tr>
+<tr>
+<td>animal_alpha</td>
+<td>feeding</td>
+<td>38.00</td>
+<td>52.00</td>
+<td>1140–1560</td>
+<td>Demo Reviewer</td>
+<td>0.95</td>
+<td>Bowl A.</td>
+</tr>
+<tr>
+<td>animal_beta</td>
+<td>play</td>
+<td>12.00</td>
+<td>28.00</td>
+<td>360–840</td>
+<td>Demo Reviewer</td>
+<td>0.70</td>
+<td>Bouncy approach to alpha.</td>
+</tr>
+<tr>
+<td>animal_beta</td>
+<td>huddling</td>
+<td>40.00</td>
+<td>58.00</td>
+<td>1200–1740</td>
+<td>Demo Reviewer</td>
+<td>0.80</td>
+<td>Contact with alpha.</td>
+</tr>
+<tr>
+<td>animal_alpha</td>
+<td>pacing</td>
+<td>80.00</td>
+<td>110.00</td>
+<td>2400–3300</td>
+<td>Demo Reviewer</td>
+<td>0.55</td>
+<td>Possible welfare-relevant observation; requires human interpretation. Path repeats along wall.</td>
+</tr>
+<tr>
+<td>animal_beta</td>
+<td>restlessness</td>
+<td>88.00</td>
+<td>100.00</td>
+<td>2640–3000</td>
+<td>Demo Reviewer</td>
+<td>0.60</td>
+<td>Frequent posture changes.</td>
+</tr>
+<tr>
+<td>animal_alpha</td>
+<td>drinking</td>
+<td>132.00</td>
+<td>140.00</td>
+<td>3960–4200</td>
+<td>Demo Reviewer</td>
+<td>0.90</td>
+<td>Bottle B.</td>
+</tr>
+<tr>
+<td>animal_beta</td>
+<td>resting</td>
+<td>130.00</td>
+<td>160.00</td>
+<td>3900–4800</td>
+<td>Demo Reviewer</td>
+<td>0.85</td>
+<td></td>
+</tr>
+<tr>
+<td>animal_alpha</td>
+<td>unknown</td>
+<td>145.00</td>
+<td>152.00</td>
+<td>4350–4560</td>
+<td>Demo Reviewer</td>
+<td>0.40</td>
+<td>Occluded by enrichment object.</td>
+</tr>
+<tr>
+<td>animal_beta</td>
+<td>grooming</td>
+<td>162.00</td>
+<td>174.00</td>
+<td>4860–5220</td>
+<td>Demo Reviewer</td>
+<td>0.85</td>
+<td></td>
+</tr>
+<tr>
+<td>animal_alpha</td>
+<td>isolation</td>
+<td>158.00</td>
+<td>178.00</td>
+<td>4740–5340</td>
+<td>Demo Reviewer</td>
+<td>0.60</td>
+<td>Distance from beta exceeds baseline; expert review needed.</td>
+</tr>
+</tbody></table>
+<h2>Low-confidence tracking spans</h2>
+<p>These are spans where mean per-frame pose confidence fell below
+<code>0.60</code>. They are surfaced here so that reviewers do
+not silently rely on uncertain tracking. Each span requires human
+interpretation before drawing conclusions.</p>
+<table>
+<thead>
+<tr>
+<th>Animal</th>
+<th>Start (s)</th>
+<th>End (s)</th>
+<th>Frames</th>
+<th>Mean conf.</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>animal_alpha</td>
+<td>60.00</td>
+<td>75.03</td>
+<td>1800–2250</td>
+<td>0.35</td>
+</tr>
+<tr>
+<td>animal_beta</td>
+<td>60.00</td>
+<td>75.03</td>
+<td>1800–2250</td>
+<td>0.35</td>
+</tr>
+</tbody></table>
+<h2>Import warnings</h2>
+<table>
+<thead>
+<tr>
+<th>Severity</th>
+<th>Code</th>
+<th>Animal</th>
+<th>Frames</th>
+<th>Message</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>info</td>
+<td>parser_best_effort</td>
+<td></td>
+<td></td>
+<td>Synthetic demo data — for demonstration only. Not a real animal observation.</td>
+</tr>
+<tr>
+<td>warn</td>
+<td>low_confidence_span</td>
+<td>animal_alpha</td>
+<td>1800–2250</td>
+<td>Low-confidence pose for animal &quot;animal_alpha&quot; frames 1800–2250 (mean 0.35 &lt; 0.60)</td>
+</tr>
+<tr>
+<td>warn</td>
+<td>low_confidence_span</td>
+<td>animal_beta</td>
+<td>1800–2250</td>
+<td>Low-confidence pose for animal &quot;animal_beta&quot; frames 1800–2250 (mean 0.35 &lt; 0.60)</td>
+</tr>
+<tr>
+<td>info</td>
+<td>coordinate_gap</td>
+<td>animal_beta</td>
+<td>3599–3751</td>
+<td>Coordinate gap of 152 frames for animal &quot;animal_beta&quot; bodypart &quot;nose&quot; (frames 3599→3751)</td>
+</tr>
+<tr>
+<td>info</td>
+<td>coordinate_gap</td>
+<td>animal_beta</td>
+<td>3599–3751</td>
+<td>Coordinate gap of 152 frames for animal &quot;animal_beta&quot; bodypart &quot;spine&quot; (frames 3599→3751)</td>
+</tr>
+<tr>
+<td>info</td>
+<td>coordinate_gap</td>
+<td>animal_beta</td>
+<td>3599–3751</td>
+<td>Coordinate gap of 152 frames for animal &quot;animal_beta&quot; bodypart &quot;tail_base&quot; (frames 3599→3751)</td>
+</tr>
+</tbody></table>
+<h2>Reproducibility metadata</h2>
+<ul>
+<li><strong>App:</strong> WelfareTrace Behavior Review Workbench</li>
+<li><strong>App version:</strong> 0.1.0</li>
+<li><strong>Schema version:</strong> 1.0</li>
+<li><strong>Ethogram ID:</strong> <code>welfaretrace-default-1.0</code> (v1.0.0)</li>
+<li><strong>Session ID:</strong> <code>demo_session_001</code></li>
+<li><strong>Project ID:</strong> <code>demo_project</code></li>
+<li><strong>Source SHA-256:</strong> <code>6ace955c45943d91616bfdf9d2f31db729668c4b32169f07d3e9c2210c1fad20</code></li>
+<li><strong>Generated at:</strong> 2026-05-19T15:46:22.878Z</li>
+</ul>
+<h2>Ethical and scientific boundary statement</h2>
+<p>This report describes <strong>observed behavior patterns</strong> annotated by a human
+reviewer. Every section of this report <strong>requires human interpretation</strong> by
+qualified personnel and must not be read as a clinical or welfare
+conclusion on its own.</p>
+<ul>
+<li>Pose data alone does not determine welfare state.</li>
+<li>Annotations are observations, not diagnoses.</li>
+<li>The reviewer is responsible for domain interpretation.</li>
+<li>WelfareTrace supports review and reproducibility, <strong>not</strong> automated
+welfare decisions.</li>
+<li>Veterinary, shelter, laboratory, or welfare professionals should make
+final decisions about animal care.</li>
+</ul>
+<p>Any segments labelled as expert-review-needed in the ethogram, and any
+low-confidence tracking spans noted below, should be reviewed by a
+qualified person before drawing conclusions.</p>
+
+</body>
+</html>

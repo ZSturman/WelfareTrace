@@ -1,0 +1,7 @@
+animal_id,behavior_label,start_frame,end_frame,start_time_seconds,end_time_seconds,observer_confidence,notes
+resident,other,0,0,0.000,0.000,0.85,"From CalMS21 annotator-id_0; applies to the resident–intruder dyad."
+resident,investigation,1,365,0.033,12.167,0.85,"From CalMS21 annotator-id_0; applies to the resident–intruder dyad."
+resident,other,366,390,12.200,13.000,0.85,"From CalMS21 annotator-id_0; applies to the resident–intruder dyad."
+resident,investigation,391,766,13.033,25.533,0.85,"From CalMS21 annotator-id_0; applies to the resident–intruder dyad."
+resident,other,767,791,25.567,26.367,0.85,"From CalMS21 annotator-id_0; applies to the resident–intruder dyad."
+resident,investigation,792,899,26.400,29.967,0.85,"From CalMS21 annotator-id_0; applies to the resident–intruder dyad."

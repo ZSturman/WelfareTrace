@@ -1,0 +1,41 @@
+name: New importer
+description: Request support for a new pose-estimation / tracking source format.
+labels: ['importer']
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Source tool
+      placeholder: 'idtracker.ai 5.2 CSV export'
+    validations:
+      required: true
+  - type: textarea
+    id: format
+    attributes:
+      label: File format
+      description: >
+        Describe the columns, header structure, coordinate convention,
+        confidence/likelihood column (if any), and how animals and
+        bodyparts are encoded.
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Minimal sample
+      description: Attach a small, redacted sample file (or paste a few rows).
+      render: csv
+    validations:
+      required: true
+  - type: textarea
+    id: warnings
+    attributes:
+      label: Expected warnings
+      description: >
+        Which `ImportWarningCode`s should fire on edge cases
+        (missing confidence, multi-header, animal-id collision, …)?
+  - type: textarea
+    id: docs
+    attributes:
+      label: Upstream documentation
+      description: Links to the source tool's export documentation, if any.
