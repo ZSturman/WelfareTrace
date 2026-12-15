@@ -1,8 +1,6 @@
 # WelfareTrace functional audit — 2026-10-07
 
-<!-- WORKSPACE-RECONCILIATION:2026-10-10 -->
 
-Reconciliation 2026-10-10: [current details and actual task links](<WORKSPACE_RECONCILIATION.md>) · [flow plans and scoped results](<APP_FLOWS.md>). Historical audit instructions below retain their dates; the linked current records govern next work.
 
 Full audit capped at 15 minutes, audit/task creation only. Supported target: React/Vite browser app with IndexedDB and localStorage. Tauri is a roadmap idea, not an existing runnable target. No backend, native app or cross-device synchronization. Fixtures used a fresh port/origin 4430; original sources and personal data preserved.
 

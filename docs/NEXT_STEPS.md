@@ -1,8 +1,6 @@
 ## Functional audit current state — 2026-10-07
 
-<!-- WORKSPACE-RECONCILIATION:2026-10-10 -->
 
-Reconciliation 2026-10-10: [current details and actual task links](<WORKSPACE_RECONCILIATION.md>) · [flow plans and scoped results](<APP_FLOWS.md>). Historical audit instructions below retain their dates; the linked current records govern next work.
 
 [Actual flows, failures and exact commands](FUNCTIONAL_AUDIT.md). ONE next: validate untrusted input before persistence and report rendering (range checks, fatal-import transaction, sanitized markup). USER review scientific/ethical meaning, real video/pose use and responsive layout. Previous startup/planning notes below are historical.
 
